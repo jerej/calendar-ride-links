@@ -1,0 +1,25 @@
+{
+  "timeZone": "America/New_York",
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "dependencies": {
+    "enabledAdvancedServices": [
+      { "userSymbol": "Calendar", "serviceId": "calendar", "version": "v3" }
+    ]
+  },
+  "oauthScopes": [
+    "https://www.googleapis.com/auth/calendar.addons.execute",
+    "https://www.googleapis.com/auth/calendar.events"
+  ],
+  "addOns": {
+    "common": {
+      "name": "Ride Links",
+      "logoUrl": "https://maps.google.com/mapfiles/ms/icons/cabs.png",
+      "homepageTrigger": { "runFunction": "onHomepage" }
+    },
+    "calendar": {
+      "currentEventAccess": "METADATA",
+      "eventOpenTrigger": { "runFunction": "onEventOpen" }
+    }
+  }
+}
